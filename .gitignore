@@ -1,3 +1,19 @@
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Environment
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Native builds
+ios/
+android/
+
 # Logs
 logs
 *.log
